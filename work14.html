@@ -46,6 +46,14 @@
   <article class="prose" data-reveal>
 <h2>Overview</h2>
 <p>An end-to-end data mining and machine learning pipeline analyzing 307,511 loan applications across 122 features (Home Credit dataset) to uncover high-risk borrower profiles, predict default probability, and segment applicants by financial tier.</p>
+<h2>Project Goal</h2>
+<p>The core goal of Multi-Stage Credit Default Risk &amp; Customer Segmentation is to help lenders predict which loan applicants are likely to default, understand why those defaults happen, and group borrowers into actionable financial tiers—combining predictive accuracy with transparent risk rules across 307,511 loan records.</p>
+<p>Rather than relying on a single black-box score that only says approve or reject, each stage answers a different business question for credit risk management:</p>
+<ol>
+<li><strong>Stage 1 — Uncover Explainable Risk Drivers (FP-Growth Association Rules):</strong> Identify specific combinations of applicant and loan attributes that strongly correlate with repayment failure (for example, uncovering a 1.34x lift in default probability among male cash-loan applicants). This gives risk teams transparent, auditable red flags instead of opaque predictions.</li>
+<li><strong>Stage 2 — Predict Individual Default Probability (Random Forest Classification):</strong> Flag high-risk applications on heavily imbalanced lending data (0.733 ROC-AUC and 62% default recall), catching substantially more true defaults than a single Decision Tree baseline.</li>
+<li><strong>Stage 3 — Segment Borrowers for Tailored Lending (K-Means Clustering):</strong> Group applicants into three distinct financial profiles—economy, mid-tier, and premium—so institutions can adjust credit limits, interest terms, or manual review thresholds rather than applying a rigid one-size-fits-all cutoff.</li>
+</ol>
 <h2>Key Highlights</h2>
 <ul>
 <li><strong>Data Preprocessing at Scale:</strong> Handled high-dimensional missingness and mixed data types using median imputation and categorical encoding across 122 variables.</li>

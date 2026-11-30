@@ -1081,3 +1081,4 @@ a.footer-sign:hover i { transform: translateX(18px) rotate(-45deg); }
 .paper .grow { flex: 1; }
 .paper__actions { margin-top: auto; }
 .paper__note { font: 11px var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.skills-grid > .window:nth-child(4) { grid-column: 1 / -1; }

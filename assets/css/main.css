@@ -385,7 +385,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .proj__foot { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; font-family: var(--f-mono); font-size: 11px; color: var(--muted); letter-spacing: .1em; text-transform: uppercase; }
 .proj--soon .proj__foot .link-arrow { color: var(--muted); }
 
-.feature { display: grid; grid-template-columns: 1.3fr .7fr; gap: 0; margin-top: 40px; }
+.feature { display: grid; grid-template-columns: 1.3fr .7fr; gap: 0; margin: 40px 0 36px; }
 .feature .window__body { padding: 32px; }
 .feature h3 { font-family: var(--f-display); font-weight: 400; font-size: clamp(38px, 5vw, 56px); margin: 0; line-height: .95; text-transform: uppercase; }
 .feature p { color: var(--ink-2); }
